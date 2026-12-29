@@ -1,0 +1,11 @@
+dist/
+site.tar.gz
+.local/
+.env
+.env.local
+.dev.vars
+node_modules/
+*.zip
+
+# Hosting identity is specific to the deployment account
+.openai/hosting.json

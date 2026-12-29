@@ -1,0 +1,14 @@
+{
+  "name": "abancay-ciudad-inteligente",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "test": "npm run build && npm run validate && node tests/api.test.mjs",
+    "dev": "npm run build && node scripts/local-dev.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

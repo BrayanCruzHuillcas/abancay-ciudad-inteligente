@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portal ciudadano de reporte y seguimiento de incidencias urbanas en Abancay.">
+<title>Abancay Ciudad Inteligente</title><link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<div id="shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#inicio"><div class="brand-mark"><span></span><span></span><span></span></div><div><strong>Abancay</strong><small>Ciudad inteligente</small></div></a>
+  <div class="nav-label">PORTAL CIUDADANO</div>
+  <nav id="nav">
+    <button data-page="inicio" class="active"><span class="nav-icon">⌂</span>Inicio</button>
+    <button data-page="nuevo"><span class="nav-icon">＋</span>Nuevo reporte</button>
+    <button data-page="mis"><span class="nav-icon">▤</span>Mis reportes</button>
+    <button data-page="comunidad"><span class="nav-icon">◎</span>Comunidad</button>
+  </nav>
+  <div id="staffNav" hidden><div class="nav-label">GESTIÓN</div>
+  <nav><button data-page="gestion"><span class="nav-icon">▥</span>Gestión de incidencias</button><button data-page="usuarios" id="usersNav" hidden><span class="nav-icon">♙</span>Usuarios y permisos</button></nav></div>
+  <div class="nav-label">INFORMACIÓN</div>
+  <nav><button data-page="ayuda"><span class="nav-icon">?</span>Ayuda y privacidad</button></nav>
+  <div class="sidebar-bottom"><div class="mini-city">ACI</div><div><strong>Abancay, Apurímac</strong><small>Proyecto independiente</small></div></div>
+</aside>
+<div class="main">
+<header class="topbar"><div class="top-left"><button id="menuBtn" class="icon-button mobile-only" aria-label="Abrir menú">☰</button><span class="location-dot"></span><span>Abancay, Perú</span></div><div class="top-right"><span class="preview-tag">Piloto público</span><a id="signIn" class="btn secondary" href="/signin-with-chatgpt?return_to=/" target="_top" hidden>Iniciar sesión</a><a id="signOut" class="link-button" href="/signout-with-chatgpt?return_to=/" target="_top" hidden>Salir</a><div class="profile"><div class="avatar" id="avatar">A</div><div><strong id="userName">Cargando…</strong><small id="userRole">Portal ciudadano</small></div></div></div></header>
+<main id="content" tabindex="-1"><div class="loading">Cargando portal ciudadano…</div></main>
+<footer>Abancay Ciudad Inteligente <span>Proyecto piloto independiente · No es un canal oficial municipal.</span></footer>
+</div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div id="dialogContent"></div></dialog>
+</body>
+</html>
